@@ -1,0 +1,11 @@
+# Archivos autogenerados por Python
+__pycache__/
+
+# Base de datos local
+*.db
+
+# Archivos de registro temporales
+*.txt
+
+# Archivos autogenerados de documentación
+docs/build/
